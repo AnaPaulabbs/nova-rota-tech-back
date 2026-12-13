@@ -1,3 +1,6 @@
+## 🔗 Front-end
+O repositório da interface em ReactJS pode ser acessado [aqui](https://github.com/AnaPaulabbs/NOME-DO-REPO-FRONT).
+
 # 🚀 Nova Rota Tech — Back-End
 
 API RESTful desenvolvida para a plataforma **Nova Rota Tech**, uma iniciativa voltada para a transição de carreira, capacitação e empregabilidade de mulheres na área de tecnologia, alinhada aos Objetivos de Desenvolvimento Sustentável (ODS 4, 5 e 8) da ONU.
